@@ -19,4 +19,8 @@
         android:name="com.example.lab_week_04.DetailFragment"
         android:label="fragment_detail"
         tools:layout="@layout/fragment_detail" />
+    <fragment
+        android:id="@+id/cafeFragment2"
+        android:name="com.example.lab_week_04.CafeFragment"
+        android:label="CafeFragment" />
 </navigation>

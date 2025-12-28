@@ -37,6 +37,10 @@ class MainActivity : AppCompatActivity() {
 
         findViewById<NavigationView>(R.id.nav_view)
             .setupWithNavController(navController)
+
+        findViewById<com.google.android.material.bottomnavigation.BottomNavigationView>(
+            R.id.bottom_nav
+        ).setupWithNavController(navController)
     }
 
     override fun onSupportNavigateUp(): Boolean {
